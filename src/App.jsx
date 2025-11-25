@@ -1,3 +1,4 @@
+import Genres from "./components/Genres"
 import Nav from "./components/Nav"
 import Slider from "./components/Slider"
 
@@ -7,6 +8,8 @@ function App() {
       <Nav />
 
       <Slider />
+
+      <Genres />
     </div>
   )
 }
